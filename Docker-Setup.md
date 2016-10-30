@@ -3,7 +3,7 @@
 2. Follow instructions to install docker and verify that docker is runnig correctly
 
 3. Install Postgres Docker Instance:
-`$ docker run --name some-postgres -e POSTGRES_PASSWORD=noqueue -d postgres`
+`$ docker run --name noqueue-postgres -e POSTGRES_PASSWORD=noqueue -d postgres`
 
 4. Verify that the container is running 
 `$ docker ps`
