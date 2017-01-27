@@ -4,7 +4,7 @@ clone our project
 
 set up a PostgresSQL-Database
 
-go to the backend-directory of the project with command shell
+go to the backend-directory of the project in a console
 
     cd path/to/project/backend
 
