@@ -46,7 +46,7 @@ most of the sbt tasks our project supports downloads the necessary dependencies
 
 since 'sbt run' also resolves the dependecies you do not necessarily need to do this now
 
-## starting the server
+## Starting the server
 
 ### Starting the server
 
