@@ -1,6 +1,6 @@
 Install sbt
 
-go to the backend-directory
+go to the backend-directory with command shell
 
     cd path/to/project/backend
 
