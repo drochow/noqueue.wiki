@@ -9,7 +9,8 @@ most of the sbt tasks our project supports downloads the necessary dependencies
     // for example
     sbt test
 
-to start our server run the 
+to start our server run the run task in the backend directory
+
     sbt run
-task in the backend directory
+
 
