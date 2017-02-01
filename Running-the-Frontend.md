@@ -2,21 +2,21 @@
 
 ## Running on browser (recommended on Desktop)
 
-1. Make sure you have `npm` and `node` installed.
+- Make sure you have `npm` and `node` installed.
 
-2. Navigate to the `/frontend` folder:
+- Navigate to the `/frontend` folder:
 
 ```bash
 cd frontend
 ```
   
-3. Install the needed dependencies (only once)
+- Install the needed dependencies (only once)
 
 ```bash
 npm install
 ```
   
-4. Run the application in the browser
+- Run the application in the browser
 
 ```bash
 ionic serve
