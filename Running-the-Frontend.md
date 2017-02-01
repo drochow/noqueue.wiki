@@ -35,9 +35,17 @@ Use the following code to view NoQueue : `1c758570`
 
 In order to test the application on an iOS Simulator, you have to install and configure XCode.
 
+```bash
+ionic build ios
+ionic emulate ios
+```
+
 ### Android
 
 Running the application on Android includes downloading and setting up Android Studio and Android SDK.
 
-
+```bash
+ionic build android
+ionic emulate android
+```
 
