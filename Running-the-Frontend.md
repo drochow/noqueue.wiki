@@ -9,13 +9,13 @@
 ```bash
 cd frontend
 ```
-
+  
 3. Install the needed dependencies (only once)
 
 ```bash
 npm install
 ```
-
+  
 4. Run the application in the browser
 
 ```bash
