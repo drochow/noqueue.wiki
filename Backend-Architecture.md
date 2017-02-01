@@ -4,7 +4,7 @@ Project Structure
   * **app** 
     * **api** ---------------_rest-api specific interfaces, classes & helpers_
       * **jwt** -----------_utils for json web tokens_
-    * **controllers**--------_this package contains all the controllers and actions who build the rest interface for our _api_
+    * **controllers**--------_controllers & actions_
     * **models** ---------_domain logic and database access layer_
       * **db** -----------_entities, slick table definitions, dal, db driver_
     * **modules** -------- _module specific configurations_
