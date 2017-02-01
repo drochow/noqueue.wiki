@@ -1,5 +1,5 @@
 ***
-### apiProject Structure 
+### Project Structure 
 
 * **backend**
   * **app** 
