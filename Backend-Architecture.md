@@ -10,11 +10,11 @@ Project Structure
     * **modules** -------- _module specific configurations_
     * **services** -------_external services_
     * **utils** ----------_error helpers and error handler_
-  * **bin** --------------_activator_
+  * _bin  --------------activator_ **(not relevant)**
   * **conf** -------------_application configuration files_
-  * **libexec** ----------_activator jar_
+  * _libexec ----------activator jar_ **(not relevant)**
   * **logs** -------------_contains application log_
-  * **project** ----------_further configurations like used plugins_
+  * _project ----------further configurations like used plugins_ **(not relevant)**
   * **test** -------------_test suites_ 
   * **build.sbt** --------_scala build tool configuration_
 
