@@ -1,6 +1,6 @@
 # Installing and starting the server
 
-##Installing the server
+## Installing the server
 
 ### Preparing the environment
 
